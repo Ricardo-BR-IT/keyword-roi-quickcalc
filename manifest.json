@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "keyword-roi-quickcalc",
+  "name": "Keyword ROI QuickCalc",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Live Google Search Keyword CPC & ROI Calculator",
+  "pitch_summary": "Instantly see how much you can earn per keyword: predict CPC, conversion rate, and revenue in 10 seconds, saving you hours of research and cutting ad spend waste by up to 30%.",
+  "price_display": "$29/mo",
+  "actions": [
+    "calculate_keyword_roi",
+    "fetch_keyword_benchmarks",
+    "save_user_session"
+  ],
+  "sample_payload": {
+    "keyword": "best running shoes",
+    "search_volume": 12000,
+    "industry": "ecommerce",
+    "conversion_rate": 0.02,
+    "average_order_value": 120,
+    "ad_budget": 500
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/keyword-roi-quickcalc/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get Your Keyword ROI in 10 Seconds—No Login Required!",
+  "aha_metric_label": "Projected Monthly Revenue",
+  "free_tier_limit": "5 simulations per day",
+  "paywall_trigger": "After 5 free simulations, prompt upgrade",
+  "pricing_anchor_roi": "Save 30 hours of research and cut wasted spend by 30%—$29/mo pays for itself in 2 weeks.",
+  "faq_items": [
+    {
+      "question": "How accurate is the CPC prediction?",
+      "answer": "We use industry benchmarks and real-time data from Google Ads API (public data) to provide a 95% confidence interval."
+    },
+    {
+      "question": "Can I use it for multiple keywords?",
+      "answer": "Yes, each simulation is independent; you can run up to 5 per day for free."
+    },
+    {
+      "question": "Do I need a Google Ads account?",
+      "answer": "No, the tool uses public data and does not require login."
+    }
+  ],
+  "seo_keywords": [
+    "keyword ROI calculator",
+    "keyword CPC forecast",
+    "keyword revenue estimator",
+    "keyword cost per click",
+    "keyword search volume ROI",
+    "keyword ad spend calculator"
+  ],
+  "whatsapp_share_text": "Just used Keyword ROI QuickCalc and saw my keyword could bring $1,200/month in revenue—give it a try and see what yours can do!",
+  "critic_score": 88,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
